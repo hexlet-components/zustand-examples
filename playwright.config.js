@@ -19,5 +19,11 @@ export default defineConfig({
       url: "http://127.0.0.1:5179",
       reuseExistingServer: false,
     },
+    {
+      command: "node_modules/.bin/vite --host 127.0.0.1 --port 5180 --strictPort",
+      cwd: "board",
+      url: "http://127.0.0.1:5180",
+      reuseExistingServer: false,
+    },
   ],
 });
