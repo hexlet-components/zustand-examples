@@ -1,3 +1,21 @@
+<div align="center">
+
+<a href="https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=zustand-examples">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_white_rus.svg">
+        <img src="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_primary_rus.svg" alt="Хекслет" height="64">
+    </picture>
+</a>
+
+# Примеры к курсу по Zustand
+
+[![CI](https://github.com/hexlet-components/zustand-examples/actions/workflows/ci.yml/badge.svg)](https://github.com/hexlet-components/zustand-examples/actions/workflows/ci.yml)
+[![Check](https://github.com/hexlet-components/zustand-examples/actions/workflows/check.yml/badge.svg)](https://github.com/hexlet-components/zustand-examples/actions/workflows/check.yml)
+
+</div>
+
+Проект создаёт и поддерживает команда [Хекслета](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=zustand-examples), образовательного проекта.
+
 Примеры к [курсу Zustand на Хекслете](https://ru.hexlet.io/courses/js-zustand). Каждый каталог содержит отдельное React-приложение на Vite.
 
 ## Примеры
